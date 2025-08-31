@@ -123,13 +123,13 @@ To change or update fonts:
 Build the project:
 
 ```bash
-bun run build
+npm run build
 ```
 
 Preview the production build:
 
 ```bash
-bun run preview
+npm run preview
 ```
 
 The built files will be in the `dist` directory, ready for deployment to any static hosting service.
